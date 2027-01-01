@@ -1,0 +1,13 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# system
+.DS_Store
+
+# leftover tooling
+catboost_info/

@@ -1,0 +1,3 @@
+[submodule "vendor/insurance-underwriting-triage"]
+	path = vendor/insurance-underwriting-triage
+	url = https://github.com/jolares/insurance-underwriting-triage.git
