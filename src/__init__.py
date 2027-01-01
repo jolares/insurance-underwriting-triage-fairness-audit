@@ -1,13 +1,13 @@
 """Referral fairness audit helpers.
 
 Ranking data, labels, features, and evaluation live in the
-`insurance-underwriting-triage` submodule under `vendor/`.
+`insurance-underwriting-triage-ranking` submodule under `vendor/`.
 """
 
 from pathlib import Path
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
-TRIAGE_ROOT = _REPO_ROOT / "vendor" / "insurance-underwriting-triage"
+TRIAGE_ROOT = _REPO_ROOT / "vendor" / "insurance-underwriting-triage-ranking"
 _TRIAGE_SRC = TRIAGE_ROOT / "src"
 
 

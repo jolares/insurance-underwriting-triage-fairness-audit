@@ -2,7 +2,7 @@
 
 A commercial insurer scores each submission when it enters the underwriting queue and refers the highest-scoring 20% for deeper review. This repository audits that ranking decision for fairness, measurement bias, and proxy risk.
 
-The system under test is the ranking model and synthetic extract from [`insurance-underwriting-triage`](https://github.com/jolares/insurance-underwriting-triage). That repo is included here as the `vendor/insurance-underwriting-triage` submodule. The fairness decision, metrics, bakeoff, and governance artifacts are this project.
+The system under test is the ranking model and synthetic extract from [`insurance-underwriting-triage-ranking`](https://github.com/jolares/insurance-underwriting-triage-ranking). That repo is included here as the `vendor/insurance-underwriting-triage-ranking` submodule. The fairness decision, metrics, bakeoff, and governance artifacts are this project.
 
 The extract has no race, sex, or other protected-class fields. The audit therefore measures industry, state, firm size, firm age, and incomplete applications. Those slices are operational groups and possible proxies. They are a prompt for legal and actuarial review.
 
@@ -21,7 +21,7 @@ All data is synthetic. The extract snapshot is 2025-12-01. The tables and rankin
 | `applications.csv` | One commercial submission | 9,200 |
 | `claims.csv` | One recorded claim | 1,695 |
 
-The data dictionary is in [`vendor/insurance-underwriting-triage/data/queue_claim_risk/2025-12-01/README.md`](vendor/insurance-underwriting-triage/data/queue_claim_risk/2025-12-01/README.md). Labels exist only for mature bound policies: a 12-month term plus the observed maximum reporting lag of 84 days. Declined, withdrawn, and immature rows stay unlabeled.
+The data dictionary is in [`vendor/insurance-underwriting-triage-ranking/data/queue_claim_risk/2025-12-01/README.md`](vendor/insurance-underwriting-triage-ranking/data/queue_claim_risk/2025-12-01/README.md). Labels exist only for mature bound policies: a 12-month term plus the observed maximum reporting lag of 84 days. Declined, withdrawn, and immature rows stay unlabeled.
 
 ## Method
 
@@ -53,7 +53,7 @@ scripts/run_fairness_audit.py
 src/
     config.py
     fairness/
-vendor/insurance-underwriting-triage/
+vendor/insurance-underwriting-triage-ranking/
 reports/fairness/
 tests/
 .github/workflows/tests.yml
